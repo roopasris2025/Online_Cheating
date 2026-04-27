@@ -1,0 +1,7 @@
+Django==6.0.3
+djangorestframework==3.17.1
+django-cors-headers==4.9.0
+djangorestframework_simplejwt==5.5.1
+python-dotenv==1.2.2
+pymongo==4.16.0
+django-mongodb-backend==6.0.3
